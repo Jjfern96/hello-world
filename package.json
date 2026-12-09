@@ -1,0 +1,11 @@
+{
+  "name": "hello-world",
+  "private": true,
+  "description": "Hello World page (AI Organization SOP test)",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "html-validate": "^11.27.0"
+  }
+}
