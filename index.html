@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="A simple Hello World page.">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0e1117" media="(prefers-color-scheme: dark)">
+    <title>Hello World!</title>
+    <style>
+      :root {
+        --background: #f5f7fb;
+        --text: #111827;
+        --accent-start: #4f46e5;
+        --accent-end: #db2777;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #0e1117;
+          --text: #f3f4f6;
+          --accent-start: #818cf8;
+          --accent-end: #f472b6;
+        }
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: max(1.5rem, env(safe-area-inset-top)) max(1.5rem, env(safe-area-inset-right))
+          max(1.5rem, env(safe-area-inset-bottom)) max(1.5rem, env(safe-area-inset-left));
+        background: var(--background);
+        color: var(--text);
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.75rem, 13vw, 7rem);
+        font-weight: 800;
+        line-height: 1.1;
+        letter-spacing: -0.03em;
+        text-align: center;
+      }
+
+      @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+        h1 {
+          background-image: linear-gradient(120deg, var(--accent-start), var(--accent-end));
+          -webkit-background-clip: text;
+          background-clip: text;
+          -webkit-text-fill-color: transparent;
+          color: transparent;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Hello World!</h1>
+    </main>
+  </body>
+</html>
